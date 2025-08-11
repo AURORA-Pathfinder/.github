@@ -20,10 +20,17 @@ workflow of the Passive-Active Near-real Time ARchitEcture for PBL SoundIng (PAN
 - [PANTA-REI-AI](https://github.com/AURORA-Pathfinder/panta-rei-ai)
 - [PANTA-REI-MIRS]()
 
+## Physical PBL Retrieval
+
+The repositories in this section are used for physical retrievals of PBL thermodynamic profiles:
+- [Microwave Integrated Retrieval System (MIRS;DSI)](https://github.com/AURORA-Pathfinder/mirs) <- This is **not** the official NOAA release repository.
+- [CRTM simulator](https://github.com/AURORA-Pathfinder/simulator)
+
 ## Tutorials
 
 - [ARSET Machine Learning Tutorials](https://github.com/NASAARSET/ARSET_ML_Fundamentals)
 - [ILAB Jupyter Notebooks](https://github.com/nasa-nccs-hpda/ILAB_JupNotebooks)
+- [CRTM Tutorial](https://github.com/JCSDA/crtm-tutorial)
 
 ## Operations and Tools
 
